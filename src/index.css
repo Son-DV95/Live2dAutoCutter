@@ -66,3 +66,53 @@
   background-color: var(--color-brutal-green);
   color: var(--color-brutal-black);
 }
+
+/* Custom range slider styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type="range"]:focus {
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: #FFFFFF;
+  border: 2px solid var(--color-brutal-black);
+  height: 12px;
+  border-radius: 0px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--color-brutal-green);
+  border: 2px solid var(--color-brutal-black);
+  height: 24px;
+  width: 14px;
+  margin-top: -8px;
+  cursor: pointer;
+  border-radius: 0px;
+  box-shadow: 1px 1px 0px 0px rgba(20,20,20,1);
+}
+
+input[type="range"]::-moz-range-track {
+  background: #FFFFFF;
+  border: 2px solid var(--color-brutal-black);
+  height: 12px;
+  border-radius: 0px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  background: var(--color-brutal-green);
+  border: 2px solid var(--color-brutal-black);
+  height: 24px;
+  width: 14px;
+  cursor: pointer;
+  border-radius: 0px;
+  box-shadow: 1px 1px 0px 0px rgba(20,20,20,1);
+}
+
